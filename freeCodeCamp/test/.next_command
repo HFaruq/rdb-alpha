@@ -170,3 +170,6 @@ mv header.png ..
 ls --color=auto
 cd ..
 ls --color=auto
+find --help
+find images
+find -name images
