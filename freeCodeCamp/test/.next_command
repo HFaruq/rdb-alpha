@@ -178,3 +178,15 @@ find -name header.png
 find -name footer.jpeg
 mv ./images/footer/jpeg client/assets/images
 mv ./images/footer.jpeg client/assets/images
+find client/ssets/images/
+find client/ssets/images
+find client/sets/images
+find client/assets/images
+find ./client/assets/images
+find /client/assets/images
+find ./client/assets/images
+find images
+ls --color=auto
+find client/assets
+find client/assets/images
+find
