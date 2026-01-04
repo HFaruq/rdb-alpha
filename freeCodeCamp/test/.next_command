@@ -140,3 +140,5 @@ mv ./roboto.woff fonts
 find website
 website find
 find
+mv latto.ttf fonts
+mv lato.ttf fonts
