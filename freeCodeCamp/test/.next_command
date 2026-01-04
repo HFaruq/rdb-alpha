@@ -142,3 +142,4 @@ website find
 find
 mv latto.ttf fonts
 mv lato.ttf fonts
+mv ./menlo.otf fonts
