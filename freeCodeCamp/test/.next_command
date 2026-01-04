@@ -126,3 +126,4 @@ ls --color=auto
 rm ./footer.jpeg header.png
 ls --color=auto
 rm header.png
+rm footer.jpeg
